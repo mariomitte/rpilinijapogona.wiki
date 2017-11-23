@@ -10,7 +10,7 @@
 4. `python3 manage.py createsuperuser` (user:linijapogona, email:<tvoja@mail.adresa>, pass:linijapogona)
 5. `python3 manage.py runserver <ip_adresa_RPi3>:<port>`
 
-> U internet pregledniku otvara se aplikacija na adresi <ip_adresa_RPi3>:<port> koja se zadaje sa `runserver` naredbom.
+> U internet pregledniku otvara se aplikacija na adresi koja se zadaje sa `runserver` naredbom.
 
 > Razvojni server omogućava brzo i jednostavno uočavanje grešaka, što uvelike olakšava razvoj aplikacije
 

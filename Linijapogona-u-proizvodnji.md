@@ -53,7 +53,7 @@ ALLOWED_HOSTS = ['*'] # RPi3 adresa ili localhost ime
 #!/bin/bash
 
 NAME="linijapogona_app"                           # Naziv aplikacije
-DJANGODIR=/home/pi/linijapogona                   # Radni direktorij aplikacije
+DJANGODIR=/home/pi/rpilinijapogona                   # Radni direktorij aplikacije
 SOCKFILE=/home/pi/run/gunicorn.sock               # Server gunicorn.sock komunicira sa unix sock
 USER=pi                                           # RPi3 korisnik
 GROUP=pi                                          # RPi3 korisnik koji pripada grupi

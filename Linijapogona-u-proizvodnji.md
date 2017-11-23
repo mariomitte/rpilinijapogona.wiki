@@ -22,7 +22,7 @@
     * `createdb --owner linijapogona linijapogona_db`
     * Logout postgres: `logout`
 ***
-3. Povezivanje baze podataka sa postgreSQL
+3. Povezivanje Django sa postgreSQL bazom podataka
 * Preuzimanje adaptera `sudo apt-get install libpq-dev python3-dev` i instalacija `pip3 install psycopg2`
 * Uređivanje `settings.py` datoteke
 ```python

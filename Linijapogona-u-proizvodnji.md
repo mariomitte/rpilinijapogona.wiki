@@ -6,11 +6,11 @@
 
 > Preporuka je postaviti DDNS na routeru - osigurava da će pri svakoj promjeni IP adrese routera DNS ime preusmjeravati na ispravnu adresu
 ***
-1. Provjera ažuriranja i nadogradnja
+# 1. Provjera ažuriranja i nadogradnja
 * `sudo apt-get update`
 * `sudo apt-get upgrade`
 ***
-2. Baza podataka(DATABASE) - Preuzimanje `postgreSQL` i potrebnih biblioteka
+# 2. Baza podataka(DATABASE) - Preuzimanje `postgreSQL` i potrebnih biblioteka
 > Default: SQLite3 - nije potrebno mijenjati ukoliko ne postoje zahtjevi
 
 > Postavke baze podataka: `role:linijapogona, role_pass:linijapogona, superuser:n, createdb:n, new_role:n`
@@ -22,7 +22,7 @@
     * `createdb --owner linijapogona linijapogona_db`
     * Logout postgres: `logout`
 ***
-3. Povezivanje Django sa postgreSQL bazom podataka
+# 3. Povezivanje Django sa postgreSQL bazom podataka
 * Preuzimanje adaptera `sudo apt-get install libpq-dev python3-dev` i instalacija `pip3 install psycopg2`
 * Uređivanje `settings.py` datoteke
 ```python
@@ -42,7 +42,7 @@ ALLOWED_HOSTS = ['*'] # RPi3 adresa ili localhost ime
 ```
 * Izvesti promjene: python3 manage.py migrate
 ***
-4. Preuzimanje sock servera
+# 4. Preuzimanje sock servera
 > Podrazumijeva se kako se nalazimo u direktoriju `/home/pi/linijapogona/`
 * Preuzimanje: `pip3 install gunicorn`
 * Testirati novi server: `gunicorn linijapogona.wsgi:application --bind <ip_adresa_RPi3>:<port>`
@@ -81,7 +81,7 @@ exec gunicorn ${DJANGO_WSGI_MODULE}:application \
 > `sudo chmod u+x gunicorn_start.bash`
 > Pokretanje skripte `./gunicorn_start.bash`
 ***
-6. Pokretanje socket servera pri svakom pokretanju RPi3
+# 5. Pokretanje socket servera pri svakom pokretanju RPi3
 * Preuzimanje usluge za nadgledanje procesa: `sudo apt-get install supervisor`
 * Kreiranje datoteke za nadgledanje procesa `linijapogona.conf` u direktoriju `/etc/supervisor/conf.d/`
 ```bash
@@ -99,7 +99,7 @@ environment=LANG=hr_HR.UTF-8,LC_ALL=hr_HR.UTF-8              ; Postavi UTF-8 kao
     * sudo supervisorctl start/stop/restart linijapogona
     * sudo supervisorctl status linijapogona
 ***
-7. Nginx server(web poslužitelj)
+# 6. Nginx server(web poslužitelj)
 > kreirati konfiguracijsku datoteku u `/etc/nginx/sites-available/`
 
 > konfiguracijska datoteka je aktivna kada se premjesti u `/etc/nginx/sites-enabled/`, npr. `sudo ln -s /etc/nginx/sites-available/linijapogona.conf /etc/nginx/sites-enabled/linijapogona.conf`, na ovaj način dovoljno je na samo jednom mjestu uređivati datoteku za server

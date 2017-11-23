@@ -1,4 +1,4 @@
-> Alati za linijapogona u proizvodnji: PostgreSQL, Nginx, Gunicorn, Virtualenv, Supervisord
+> Alati za linijapogona u proizvodnji: PostgreSQL, Nginx, Gunicorn, Supervisord
 
 > Podrazumijeva se da je OS platforma verzija Debiana(Linux) i da postoji DNS račun koji će preusmjeravati `request` na router a `port forwarding` na RPi3 spojen na router WiFi ili kabelom
 

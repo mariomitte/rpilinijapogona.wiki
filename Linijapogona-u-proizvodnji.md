@@ -47,7 +47,7 @@ ALLOWED_HOSTS = ['*'] # RPi3 adresa ili localhost ime
 * Preuzimanje: `pip3 install gunicorn`
 * Testirati novi server: `gunicorn linijapogona.wsgi:application --bind <ip_adresa_RPi3>:<port>`
 ***
-5. Skripta za socket server
+# 5. Skripta za socket server
 * Kreirati datoteku `gunicorn_start.bash` u direktoriju `/home/pi/`
 ```bash
 #!/bin/bash
@@ -99,7 +99,7 @@ environment=LANG=hr_HR.UTF-8,LC_ALL=hr_HR.UTF-8              ; Postavi UTF-8 kao
     * sudo supervisorctl start/stop/restart linijapogona
     * sudo supervisorctl status linijapogona
 ***
-# 6. Nginx server(web poslužitelj)
+# 7. Nginx server(web poslužitelj)
 > kreirati konfiguracijsku datoteku u `/etc/nginx/sites-available/`
 
 > konfiguracijska datoteka je aktivna kada se premjesti u `/etc/nginx/sites-enabled/`, npr. `sudo ln -s /etc/nginx/sites-available/linijapogona.conf /etc/nginx/sites-enabled/linijapogona.conf`, na ovaj način dovoljno je na samo jednom mjestu uređivati datoteku za server

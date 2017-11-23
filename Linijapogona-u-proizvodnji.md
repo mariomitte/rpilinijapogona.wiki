@@ -81,7 +81,7 @@ exec gunicorn ${DJANGO_WSGI_MODULE}:application \
 > `sudo chmod u+x gunicorn_start.bash`
 > Pokretanje skripte `./gunicorn_start.bash`
 ***
-# 5. Pokretanje socket servera pri svakom pokretanju RPi3
+# 6. Pokretanje socket servera pri svakom pokretanju RPi3
 * Preuzimanje usluge za nadgledanje procesa: `sudo apt-get install supervisor`
 * Kreiranje datoteke za nadgledanje procesa `linijapogona.conf` u direktoriju `/etc/supervisor/conf.d/`
 ```bash

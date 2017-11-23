@@ -42,7 +42,7 @@ ALLOWED_HOSTS = ['*'] # RPi3 adresa ili localhost ime
 ```
 * Izvesti promjene: python3 manage.py migrate
 ***
-4. Preuzimanje novog servera
+4. Preuzimanje sock servera
 > Podrazumijeva se kako se nalazimo u direktoriju `/home/pi/linijapogona/`
 * Preuzimanje: `pip3 install gunicorn`
 * Testirati novi server: `gunicorn linijapogona.wsgi:application --bind <ip_adresa_RPi3>:<port>`

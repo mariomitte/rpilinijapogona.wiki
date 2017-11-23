@@ -171,4 +171,6 @@ server {
 ```
 * Korištenje nginx servera:
     * `sudo service nginx start`
+    * `sudo service nginx restart`
+    * `sudo service nginx status`
 ***

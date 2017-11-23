@@ -2,7 +2,7 @@
 
 > Podrazumijeva se da je OS platforma verzija Debiana(Linux) i da postoji DNS račun koji će preusmjeravati `request` na router a `port forwarding` na RPi3 spojen na router WiFi ili kabelom
 
-> Port forwarding postaviti prema uputama proizvođača.
+> Port forwarding postaviti prema uputama proizvođača routera.
 
 > Preporuka je postaviti DDNS na routeru - osigurava naziv domene za uređaj(router) koji može mijenjati svoju IP adresu na mreži.
 ***

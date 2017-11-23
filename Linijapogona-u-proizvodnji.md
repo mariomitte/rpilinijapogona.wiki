@@ -15,7 +15,6 @@
 
 > Postavke baze podataka: `role:linijapogona, role_pass:linijapogona, superuser:n, createdb:n, new_role:n`
 * `sudo apt-get install postgresql postgresql-contrib`
-* `sudo apt-get install postgresql postgresql-contrib`
 * Kreiranje korisnika i baze podataka:
     * `sudo su - postgres`
     * `createuser --interactive -P`

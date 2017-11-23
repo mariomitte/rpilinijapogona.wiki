@@ -4,7 +4,7 @@
 
 > Port forwarding postaviti prema uputama proizvođača routera.
 
-> Preporuka je postaviti DDNS na routeru - osigurava naziv domene za uređaj(router) koji može mijenjati svoju IP adresu na mreži.
+> Preporuka je postaviti DDNS na routeru - osigurava da će pri svakoj promjeni IP adrese routera DNS ime preusmjeravati na ispravnu adresu
 ***
 1. Provjera ažuriranja i nadogradnja
 * `sudo apt-get update`

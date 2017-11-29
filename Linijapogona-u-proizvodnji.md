@@ -1,10 +1,10 @@
-> Alati za linijapogona u proizvodnji: PostgreSQL, Nginx, Gunicorn, Supervisord
+> Alati za aplikaciju u proizvodnji: PostgreSQL, Nginx, Gunicorn, Supervisord
 
-> Podrazumijeva se da je OS platforma verzija Debiana(Linux) i da postoji DNS račun koji će preusmjeravati `request` na router a `port forwarding` na RPi3 spojen na router WiFi ili kabelom
+> Podrazumijeva se da je OS platforma verzija Debiana(Linux) i da postoji DNS račun koji će preusmjeravati zahtjev na RPi3 poslužitelj.
 
 > Port forwarding postaviti prema uputama proizvođača routera.
 
-> Preporuka je postaviti DDNS na routeru - osigurava da će pri svakoj promjeni IP adrese routera DNS ime preusmjeravati na ispravnu adresu
+> Preporuka je postaviti dinamični DNS na routeru - osigurava da će pri svakoj promjeni IP adrese routera DNS ime preusmjeravati na ispravnu adresu
 ***
 # 1. Provjera ažuriranja i nadogradnja
 * `sudo apt-get update`

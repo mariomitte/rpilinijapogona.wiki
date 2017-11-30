@@ -37,6 +37,7 @@ server {
 	server_name <WEB_STRANICA.COM>;
 	ssl_certificate /etc/letsencrypt/live/<WEB_STRANICA.COM>/fullchain.pem;
 	ssl_certificate_key /etc/letsencrypt/live/<WEB_STRANICA.COM>/privkey.pem;
+}
 ```
 ```bash
 server {

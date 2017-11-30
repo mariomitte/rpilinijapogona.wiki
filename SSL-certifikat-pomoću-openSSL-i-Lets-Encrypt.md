@@ -44,6 +44,7 @@ server {
         ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers         HIGH:!aNULL:!MD5;
 }
+```
 
 Prema tutorijalu na [nginx.org](http://nginx.org/en/docs/http/configuring_https_servers.html) slijedi konačna datoteka za nginx server aplikacije Linija pogona
 

@@ -34,9 +34,9 @@ server {
 	#listen 80 default_server;
 	#listen [::]:80 default_server ipv6only=on;
 	listen 443 ssl;
-	server_name psyber.io;
-	ssl_certificate /etc/letsencrypt/live/example.com/fullchain.pem;
-	ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem;
+	server_name <WEB_STRANICA.COM>;
+	ssl_certificate /etc/letsencrypt/live/<WEB_STRANICA.COM>/fullchain.pem;
+	ssl_certificate_key /etc/letsencrypt/live/<WEB_STRANICA.COM>/privkey.pem;
 ```
 ```bash
 server {
